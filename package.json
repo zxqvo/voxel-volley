@@ -1,0 +1,8 @@
+{
+  "name": "voxel-volley",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Voxel Volley game + matchmaking/ranked server",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
